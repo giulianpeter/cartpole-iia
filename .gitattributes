@@ -1,0 +1,8 @@
+* text=auto eol=lf
+results/*.json -text
+*.zip binary
+*.pt binary
+*.png binary
+*.pdf binary
+*.mp4 binary
+*.gif binary

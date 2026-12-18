@@ -1,0 +1,4 @@
+pymupdf==2.2
+playwright==1.66.0
+imageio-ffmpeg==0.8.2
+pillow==13.0.0

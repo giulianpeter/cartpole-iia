@@ -1,0 +1,15 @@
+main: [0, 1, 2, 3, 4]
+ablation: [0, 1, 2]
+sweep: [10, 11, 12]
+pilots: [42]
+validation_seed: 30000
+random_seed: 42
+gain: 0.5
+threshold: 475
+workers: 4
+demo_seed: 0
+clips: [15000, 37500, 50000]
+ablations:
+  no_target: {target: false}
+  no_replay: {replay: false}
+  neither: {target: false, replay: false}

@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.log
+*.err
+.env*
+propuesta_trabajo.pdf
+docs/superpowers/
+docs/plan.md
+privado/
+runs/
+memoria/revision.png
+STYLE.md
